@@ -140,7 +140,7 @@ Interface Kanban complète avec drag & drop des tâches.
 Tableau de bord avec visualisation des données du projet.
 
 ### 🎨 Interface utilisateur
-#### Mode sombre
+#### Traduction EN/FR
 ![Traduction Française Anglaise](public/screenshots/translate.png)
 Interface traduite en français et anglais.
 
