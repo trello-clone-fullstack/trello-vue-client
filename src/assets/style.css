@@ -1,0 +1,101 @@
+/* Tailwind CSS */
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+
+
+/* PrimeIcons */
+@import 'primeicons/primeicons.css';
+
+/* Google Fonts - Inter pour Trello Clone */
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap'); */
+
+/* Variables CSS pour personnaliser PrimeVue sans thème */
+:root {
+    /* Police principale */
+    --font-family-base: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    
+    /* Couleurs principales */
+    --p-primary-color: #3b82f6;
+    --p-primary-color-text: #ffffff;
+    
+    /* Surfaces (fonds) */
+    --p-surface-0: #ffffff;
+    --p-surface-50: #f9fafb;
+    --p-surface-100: #f3f4f6;
+    
+    /* Texte */
+    --p-content-color: #1f2937;
+    --p-content-color-secondary: #6b7280;
+    
+    /* Bordures */
+    --p-border-color: #d1d5db;
+    
+    /* Erreurs */
+    --p-highlight-bg-color: #fef2f2;
+    --p-highlight-text-color: #dc2626;
+    --p-highlight-border-color: #fecaca;
+    
+    /* Boutons - force le bleu */
+    --p-button-primary-bg: #3b82f6;
+    --p-button-primary-text-color: #ffffff;
+    --p-button-primary-border-color: #3b82f6;
+    --p-button-primary-hover-bg: #2563eb;
+    --p-button-primary-active-bg: #1d4ed8;
+}
+
+/* Application de la police à toute l'application */
+body {
+    font-family: var(--font-family-base);
+}
+
+/* Force la police pour les composants PrimeVue */
+.p-component, .p-inputtext, .p-button, .p-message {
+    font-family: var(--font-family-base) !important;
+}
+
+/* Styles spécifiques pour les inputs en dark mode */
+:root[data-theme="dark"] .p-inputtext {
+    background-color: #131a20 !important;
+    color: #a1aad3 !important;
+    border-color: #6b7280 !important;
+}
+
+:root[data-theme="dark"] .p-inputtext::placeholder {
+    color: #9ca3af !important;
+}
+
+/* Variables dark mode pour PrimeVue */
+:root[data-theme="dark"] {
+    /* Couleurs principales */
+    --p-primary-color: #60a5fa;
+    --p-primary-color-text: #ffffff;
+    
+    /* Surfaces (fonds) */
+    --p-surface-0: #111827;
+    --p-surface-50: #1f2937;
+    --p-surface-100: #374151;
+    
+    /* Texte */
+    /* Textes et contenu */
+    --p-content-color: #ffffff;
+    --p-content-color-secondary: #d1d5db;
+    --p-input-text-color: #ffffff;
+    --p-input-bg-color: #cc5454;
+    --p-input-border-color: #6b7280;
+    
+    /* Bordures */
+    --p-border-color: #4b5563;
+    
+    /* Erreurs */
+    --p-highlight-bg-color: #7f1d1d;
+    --p-highlight-text-color: #fca5a5;
+    --p-highlight-border-color: #991b1b;
+    
+    /* Boutons - force le bleu en mode sombre */
+    --p-button-primary-bg: #3b82f6;
+    --p-button-primary-text-color: #ffffff;
+    --p-button-primary-border-color: #3b82f6;
+    --p-button-primary-hover-bg: #2563eb;
+    --p-button-primary-active-bg: #1d4ed8;
+}

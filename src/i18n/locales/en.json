@@ -1,0 +1,233 @@
+{
+    "header":{
+        "linkRegister":"Sign in",
+        "linkLogin":"Log in"
+    },
+
+    "formRegister":{
+        "title":"Sign in",
+        "subtitle":"Create your Trello Clone account",
+        "buttonRegister":"Sign in",
+        "closetitle":"Already have an account ?",
+        "linkLogin":"Log in"
+    },
+
+    "errorFormRegister":{
+        "lastnameRequired":"Lastname is required",
+        "firstnameRequired":"Firstname is required",
+        "emailRequired":"Email is required",
+        "emailInvalid": "Email isn't valide",
+        "passwordRequired":"Password is required",
+        "passwordMin":"Password should be contain 8 characters",
+        "passwordConfirmationRequired":"Password confirmation is required",
+        "passwordConfirmationMatch":"The password confirmation must match the password"
+    },
+
+    "toastRegister":{
+        "summary" :"Registration successful" ,
+        "detail" : "Please log in" 
+    },
+    "toastLogin":{
+        "summary" :"Login successful"
+    },
+    "placeholderRegister":{
+        "name":"Lastname",
+        "subname":"Firstname",
+        "email":"Email",
+        "password":"Password",
+        "password_confirmation":"Confirm password"
+    },
+
+    "formLogin":{
+        "title":"Log in",
+        "subtitle":"Access your Trello Clone space",
+        "buttonLogin":"Log in",
+        "closetitle":"Don't have an account yet ?",
+        "linkRegister":"Sign up"
+    },
+    "errorFormLogin": {   
+        "emailRequired":"Email is required",
+        "emailInvalid": "Email isn't valide",
+        "passwordRequired":"Password is required"
+    },
+
+    "placeholderLogin": {
+        "email":"Email",
+        "password":"Password"
+    },
+    "userInterface":{  
+        "contentHome": {
+                "title":"Welcome to Trello Clone",
+                "subtitle":"Manage your projects and tasks efficiently with our intuitive and modern interface.",
+                "featureCard1": {
+                    "title": "Projects",
+                    "description": "Create and manage all your projects in one place."
+                },
+                "featureCard2": {
+                    "title": "Tasks",
+                    "description": "Organize and track the progress of your tasks."
+                },
+                "featureCard3": { 
+                    "title": "Fast",
+                    "description": "Fast and responsive interface for maximum productivity"
+                },
+                "button":"Get Started"  
+            },
+        "contentProjects": {
+            "title":"My Projects",
+            "buttonCreateProject":" New project",
+
+            "loadingProjects":"Loading projects",
+        
+            "formNewProject": {
+                "title":"Create a new project",
+                "titleEdit":"Edit the project",
+                "placeholdername":"Project name",
+                "placeholderDescription":"Project description (Optional)",
+                "buttonCreate":"Create",
+                "buttonCancel":"Cancel",
+                "buttonEdit":"Save"
+            },
+            "deleteProject": {
+                "title":"Delete project",
+                "message":"Are you sure you want to delete this project ? ",
+                "buttonDelete":"Delete",
+                "buttonCancel":"Cancel"
+            },
+            "toastcreate":{
+                "summary": "Project created",
+                "detail": "The project was successfully launched"
+            },
+            "toastdelete":{
+                "summary": "Project deleted",
+                "detail": "The project has been successfully deleted"
+            },
+            "toastedit":{
+                "summary": "Project updated",
+                "detail": "The project has been successfully modified"
+            },
+            "project_id":{
+                "projectDetails":{
+                    
+                    "description":"None Description",
+                    "buttonStatus":"Create Status",
+                    "buttonDelete":"Delete Project",
+                    "maxStatus": "Maximum of 3 statuses achieved"
+                },
+                "status":{
+                    "nameupdate":"Update a status",
+                    "namecreate":"Create a status"
+                },
+                "task":{
+                    "nameupdate":"Update a task",
+                    "namecreate":"Create a task"
+                },
+                    
+                "formStatus":{
+                    "nameStatus":"Status",
+                    "placeholdername":"Task name",
+                    "color":"Color",
+                    "buttonCreate":"Create",
+                    "buttonEdit":"Update",
+                    "buttonCancel":"Cancel"
+                },
+
+                "formTask":{
+                    "nametask":"Task",
+                    "placeholdername":"Task name",
+                    "description":"Description",
+                    "placeholderdescription":"Task Description",
+                    "buttonCreate":"Create",
+                    "buttonEdit":"Update",
+                    "buttonCancel":"Cancel"
+                },
+                "toastColor":{
+                    "summary": "Color already used",
+                    "detail": "This color is already in use by another status"
+
+                },
+                "toastTaskUp":{
+                    "summary": "Success",
+                    "detail": "Task updated successfully"
+
+                },
+                "toastTaskDel":{
+                    "summary": "Success",
+                    "detail": "Task deleted successfully"
+                },
+                "toastTaskCre":{
+                    "summary": "Success",
+                    "detail": "Task created successfully"
+                },
+
+                "toastStatusUp":{
+                    "summary":"Success",
+                    "update":"Updated"
+
+                },
+                "toastStatusDel":{
+                    "summary": "with success",
+                    "detail": "Status deleted successfully"
+
+                },
+                "toastStatusCre":{
+                    "summary":"Success",
+                    "create":"Created"
+                },
+
+                "deleteStatus":{
+                    "title":"Delete the status",
+                    "message":"Are you sure you want to delete this status ? This action cannot be undone.",
+                    "confirm-text":"Delete",
+                    "cancel-text":"Cancel"
+                },
+
+                "deleteTask":{
+                    "title":"Delete the task",
+                    "message":"Are you sure you want to delete this task ? This action cannot be undone.",
+                    "confirm-text":"Delete",
+                    "cancel-text":"Cancel"
+                }
+            }
+        },
+        "contentStatistics": {
+            "title":"Global Statistics",
+            "subtitle":"Visualize the progress of your projects with our interactive charts and graphs.",
+            "cardtotal":"Total Projects",
+            "cardcompleted":"Completed Projects",
+            "cardpending":"Pending Projects",
+            "cardproductivity":"Productivity",
+            "repartionTasks": "Tasks Repartition", 
+            "statisticsByProject":{
+                "title":"Statistics by Project",
+                "project_name":"Project name",
+                "total_tasks":"Total Tasks",
+                "completed_tasks":"Completed Tasks",
+                "productivity_project":"Productivity"
+            },
+            "alert":{
+                "title":"Maximum Productivity!",
+                "message":"All tasks are complete. Great job!"
+            }
+        },
+        "layoutLogout":{
+            "button":"Logout"
+        },
+        "sidebar":{
+            "home": "Home",
+            "projects": "Projects",
+            "statistics": "Statistics"
+
+        },
+        "taskDetails":{
+            "title":"Task details",
+            "name":"Task name",
+            "description":"Description",
+            "descritip":"None Description",
+            "status":"Status",
+            "date":"Date created",
+            "buttonCancel":"Cancel"
+        }
+    } 
+}
+

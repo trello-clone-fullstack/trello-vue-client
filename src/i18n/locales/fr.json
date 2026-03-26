@@ -1,0 +1,240 @@
+{
+
+    "header":{
+        "linkRegister":"Inscription",
+        "linkLogin":"Connexion"
+    },
+
+    "formRegister":{
+        "title":"Inscription",
+        "subtitle":"Créer votre compte Trello Clone",
+        "buttonRegister":"S'inscrire",
+        "closetitle":"Déjà un compte ?",
+        "linkLogin":"Connectez-vous"
+    },
+
+    "errorFormRegister":{
+        "lastnameRequired":"Le nom est requis",
+        "firstnameRequired":"Le prénom est requis",
+        "emailRequired":"L'email est requis",
+        "emailInvalid":"L'email doit être une adresse email valide",
+        "passwordRequired":"Le mot de passe est requis",
+        "passwordMin":"Le mot de passe doit comporter au moins 6 caractères",
+        "passwordConfirmationRequired":"La confirmation du mot de passe est requise",
+        "passwordConfirmationMatch":"La confirmation du mot de passe doit correspondre au mot de passe"
+    },
+
+    "placeholderRegister":{
+        "name":"Nom",
+        "subname":"Prénom",
+        "email":"Email",
+        "password":"Mot de passe",
+        "password_confirmation":"Confirmer le mot de passe"
+    },
+
+    "formLogin":{
+        "title":"Connexion",
+        "subtitle":"Accédez à votre espace Trello Clone",
+        "buttonLogin":"Se connecter",
+        "closetitle":"Pas encore de compte ?",
+        "linkRegister":"Inscrivez-vous"
+    },
+    "errorFormLogin": {   
+        "emailRequired":"L'email est requis",
+        "emailInvalid":"L'email doit être une adresse email valide",
+        "passwordRequired":"Le mot de passe est requis"
+    },
+    "toastRegister":{
+        "summary" :"Inscription réussie" ,
+        "detail" : "Veuillez-vous connecter" 
+    },
+    "toastLogin":{
+        "summary" :"Connexion réussie"
+    },
+
+    "placeholderLogin": {
+        "email":"Email",
+        "password":"Mot de passe"
+    },
+
+    "userInterface":{
+        "sidebar":{
+        "home": "Accueil",
+        "projects": "Projets",
+        "statistics": "Statistiques"
+
+    },
+        "contentHome": {
+            "title":"Bienvenue sur Trello Clone",
+            "subtitle":"Gérez vos projets et tâches efficacement avec notre interface intuitive et moderne.",
+            "featureCard1": {
+                "title": "Projets",
+                "description": "Créez et gérez tous vos projets en un seul endroit."
+            },
+            "featureCard2": {
+                "title": "Tâches",
+                "description": "Organisez et suivez l'avancement de vos tâches."
+            },
+            "featureCard3": { 
+                "title": "Rapide",
+                "description": "Interface rapide et responsive pour une productivité maximale"
+            },
+            "button":"Commencer"  
+        },
+        "contentProjects": {
+            "title":"Mes Projets",
+            "buttonCreateProject":" Nouveau projet",
+        
+            "loadingProjects":"Chargement des projets",
+
+
+            "formNewProject": {
+                "title":"Créer un nouveau projet",
+                "titleEdit":"Modifier le projet",
+                "placeholdername":"Nom du projet",
+                "placeholderDescription":"Description du projet (Optionnel)",
+                "buttonCreate":"Créer",
+                "buttonCancel":"Annuler",
+                "buttonEdit":"Sauvegarder"
+
+            },
+            "deleteProject": {
+                "title":"Supprimer le projet",
+                "message":"Êtes-vous sûr de vouloir supprimer ce projet ? ",
+                "buttonDelete":"Supprimer",
+                "buttonCancel":"Annuler"
+            },
+
+            "toastcreate":{
+                "summary": "Projet créé",
+                "detail": "Le projet a été créé avec succès"
+            },
+            "toastdelete":{
+                "summary": "Projet supprimé",
+                "detail": "Le projet a été supprimé avec succès"
+            },
+            "toastedit":{
+                "summary": "Projet mis à jour",
+                "detail": "Le projet a été modifié avec succès"
+            },
+            "project_id":{
+                "projectDetails":{
+                    "description":"Aucune Description",
+                    "buttonStatus":"Créer un statut",
+                    "buttonDelete":"Supprimer le projet",
+                    "maxStatus": "Maximum 3 statuts atteints"
+
+                },
+                "status":{
+                    "nameupdate":"Modifier un statut",
+                    "namecreate":"Créer un statut"
+                },
+                "task":{
+                    "nameupdate":"Modifier une tâche ",
+                    "namecreate":"Créer une tâche"
+                },
+                    
+                "formStatus":{
+                    "nameStatus":" Status",
+                    "placeholdername":"Nom de la status",
+                    "color":"Couleur",
+                    "buttonCreate":"Créer",
+                    "buttonEdit":"Modifier",
+                    "buttonCancel":"Annuler"
+                },
+
+                "formTask":{
+                    "nametask":"Nouvelle tâche",
+                    "placeholdername":"Nom de la tâche",
+                    "placeholderdescription":"Description de la tâche",
+                    "buttonCreate":"Créer",
+                    "buttonEdit":"Modifier",
+                    "buttonCancel":"Annuler"
+                },
+
+                "toastColor":{
+                    "summary": "Couleur déjà utilisé",
+                    "detail": "Cette couleur est déjà utilisé par un autre status"
+
+                },
+                "toastTaskUp":{
+                    "summary": "Succès",
+                    "detail": "Tâche modifiée avec succès"
+
+                },
+                "toastTaskDel":{
+                    "summary": "Succès",
+                    "detail": "Tâche supprimée avec succès"
+                },
+                "toastTaskCre":{
+                    "summary": "Succès",
+                    "detail": "Tâche créée avec succès"
+                },
+
+                "toastStatusUp":{
+                    "summary":"Succès",
+                    "update":"modifié"
+
+                },
+                "toastStatusDel":{
+                    "summary": "Succès",
+                    "detail": "Statut supprimé avec succès"
+
+                },
+                "toastStatusCre":{
+                    "summary":"Succès",
+                    "create":"Créé"
+                },
+
+
+                "deleteStatus":{
+                    "title":"Supprimer le statut",
+                    "message":"Êtes-vous sûr de vouloir supprimer ce statut ? Cette action est irréversible.",
+                    "confirm-text":"Supprimer",
+                    "cancel-text":"Annuler"
+                },
+
+                "deleteTask":{
+                    "title":"Supprimer la tâche",
+                    "message":"Êtes-vous sûr de vouloir supprimer cette tâche ? Cette action est irréversible.",
+                    "confirm-text":"Supprimer",
+                    "cancel-text":"Annuler"
+                }
+            }
+        },
+        "contentStatistics": {
+        "title":"Statistiques Globales",
+        "subtitle":"Aperçu de vos statistiques",
+        "cardtotal":"Total projets",
+        "cardcompleted":"Projets terminés",
+        "cardpending":"Projets en cours",
+        "cardproductivity":"Productivité",
+        "repartionTasks": "Répartition des tâches", 
+        "statisticsByProject":{
+            "title":"Statistiques par projet",
+            "project_name":"Nom du projet",
+            "total_tasks":"Tâches totales",
+            "completed_tasks":"Tâches terminées",
+            "productivity_project":"Productivité"
+        },
+        "alert":{
+                "title":"Productivité Maximale!",
+                "message":"Toutes les tâches sont terminées. Excellent travail!"
+        }
+    },
+    "layoutLogout":{
+        "button":"Déconnexion"
+    },
+    "taskDetails":{
+            "title":"Détails de la tâche",
+            "name":"Nom de la tâche",
+            "description":"Description",
+            "descritip":"Aucune Description",
+            "status":"Status",
+            "date":"Date de création",
+            "buttonCancel":"Fermer"
+
+        }
+
+}
+}
