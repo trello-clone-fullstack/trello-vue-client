@@ -170,4 +170,4 @@ Les fichiers build seront générés dans le dossier `dist/` et pourront être d
 
 ---
 
-**Développé avec ❤️ et Vue 3**
+**Développé avec Vue 3**
