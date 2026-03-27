@@ -4,33 +4,33 @@ Application frontend moderne pour le clone Trello construite avec **Vue 3**, **P
 
 ---
 
-## 🚀 Fonctionnalités
+## Fonctionnalités
 
-### 📋 Gestion de Projets
+### Gestion de Projets
 - **Création et modification** de projets
 - **Interface intuitive** pour organiser les tâches
 - **Affichage en temps réel** des modifications
 
-### ✅ Gestion des Tâches
+### Gestion des Tâches
 - **Drag & Drop** natif avec vuedraggable
 - **Création/modification/suppression** des tâches
 - **Organisation par statuts** personnalisables
 - **Mise à jour en temps réel** des positions
 
-### 🎨 Interface Utilisateur
+### Interface Utilisateur
 - **Design moderne** avec PrimeVue
 - **Thème responsive** avec TailwindCSS
 - **Mode sombre/clair** intégré
 - **Interface intuitive** et accessible
 
-### 🔐 Authentification
+### Authentification
 - **Connexion/inscription** sécurisées
 - **Gestion des sessions** avec tokens
 - **Protection des routes** privées
 
 ---
 
-## 🛠️ Stack Technique
+## Stack Technique
 
 | Technologie | Version | Description |
 |-------------|--------|-------------|
@@ -44,7 +44,7 @@ Application frontend moderne pour le clone Trello construite avec **Vue 3**, **P
 
 ---
 
-## 📋 Prérequis
+##  Prérequis
 
 - **Node.js** 20.19+ ou 22.12+
 - **npm** ou **yarn**
@@ -52,7 +52,7 @@ Application frontend moderne pour le clone Trello construite avec **Vue 3**, **P
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1. Cloner le projet
 ```bash
@@ -83,7 +83,7 @@ L'application sera accessible sur `http://localhost:5173`
 
 ---
 
-## 🔧 Scripts Disponibles
+## Scripts Disponibles
 
 ```bash
 # Développement
@@ -94,7 +94,7 @@ npm run preview      # Aperçu du build de production
 
 ---
 
-## 📁 Structure du Projet
+## Structure du Projet
 
 ```
 src/
@@ -111,13 +111,13 @@ src/
 
 ---
 
-## 🖼️ Captures d'écran
+## Captures d'écran
 
-### 🏠 Page d'accueil
+### Page d'accueil
 ![Page d'accueil](public/screenshots/home.png)
 Interface principale avec la liste des projets et accès rapide aux fonctionnalités.
 
-### 🔐 Authentification
+### Authentification
 #### Connexion
 ![Page de connexion](public/screenshots/login.png)
 Formulaire de connexion sécurisé avec validation des champs.
@@ -126,7 +126,7 @@ Formulaire de connexion sécurisé avec validation des champs.
 ![Page d'inscription](public/screenshots/register.png)
 Formulaire d'inscription avec vérification des données utilisateur.
 
-### 📋 Gestion des Projets
+### Gestion des Projets
 #### Liste des projets
 ![Liste des projets](public/screenshots/projects.png)
 Vue d'ensemble de tous les projets avec options de gestion.
@@ -135,11 +135,11 @@ Vue d'ensemble de tous les projets avec options de gestion.
 ![Détails projet](public/screenshots/project_detail.png)
 Interface Kanban complète avec drag & drop des tâches.
 
-### 📊 Statistiques
+### Statistiques
 ![Page statistiques](public/screenshots/statistics.png)
 Tableau de bord avec visualisation des données du projet.
 
-### 🎨 Interface utilisateur
+### Interface utilisateur
 #### Traduction EN/FR
 ![Traduction Française Anglaise](public/screenshots/translate.png)
 Interface traduite en français et anglais.
@@ -150,7 +150,7 @@ Interface en mode clair avec design moderne.
 
 ---
 
-## 🔗 Connexion avec le Backend
+## Connexion avec le Backend
 
 L'application frontend se connecte automatiquement à l'API Laravel configurée dans `VITE_API_BASE_URL`. Assurez-vous que :
 
@@ -159,7 +159,7 @@ L'application frontend se connecte automatiquement à l'API Laravel configurée 
 
 ---
 
-## 🚀 Déploiement
+## Déploiement
 
 ### Build pour production
 ```bash
